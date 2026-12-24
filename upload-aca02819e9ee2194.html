@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Diagnify AI | Company Profile</title>
+<meta name="description" content="Diagnify AI: AI training, agentic AI solutions, AI automation and medical AI. Company profile and portfolio.">
+<meta property="og:title" content="Diagnify AI | Company Profile">
+<meta property="og:description" content="AI training, agentic AI, AI automation and medical imaging AI. Portfolio of delivered projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#ffffff;--bg2:#f4f7fb;--ink:#0b1b33;--ink2:#46566e;--line:#e1e7ef;
+  --brand:#0d6efd;--brand2:#14b8a6;--navy:#07152b;--card:#ffffff;
+  --grad:linear-gradient(135deg,#0d6efd 0%,#14b8a6 100%);
+  --sh:0 1px 2px rgba(11,27,51,.05),0 8px 24px rgba(11,27,51,.06);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4{font-family:"Space Grotesk",Inter,sans-serif;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:96px 0}
+.eyebrow{display:inline-block;font-size:.78rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--brand)}
+.sec-h{max-width:720px;margin-bottom:48px}
+.sec-h h2{font-size:clamp(1.9rem,3.6vw,2.6rem);margin:10px 0 14px}
+.sec-h p{color:var(--ink2);font-size:1.06rem}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:10px;font-weight:600;font-size:.95rem;border:1px solid var(--line);background:#fff;color:var(--ink);transition:.2s;cursor:pointer}
+.btn:hover{transform:translateY(-1px);box-shadow:var(--sh)}
+.btn.pri{background:var(--grad);color:#fff;border:0}
+.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.3)}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Space Grotesk";font-weight:700;font-size:1.25rem}
+.logo i{width:34px;height:34px;border-radius:9px;background:var(--grad);display:grid;place-items:center;color:#fff;font-style:normal;font-size:1rem}
+.logo b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nl{display:flex;gap:26px;font-size:.92rem;font-weight:500;color:var(--ink2)}
+.nl a:hover{color:var(--brand)}
+.nav-cta{padding:9px 16px;font-size:.88rem}
+@media(max-width:900px){.nl{display:none}}
+
+/* hero */
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:110px 0 90px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 400px at 85% 20%,rgba(20,184,166,.28),transparent 70%),radial-gradient(700px 500px at 10% 100%,rgba(13,110,253,.30),transparent 70%)}
+.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(180deg,#000,transparent)}
+.hero .wrap{position:relative;z-index:1}
+.hero .eyebrow{color:#5eead4}
+.hero h1{font-size:clamp(2.3rem,5.4vw,4rem);max-width:900px;margin:16px 0 22px}
+.hero h1 span{background:linear-gradient(90deg,#60a5fa,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:1.15rem;color:#b9c6da;max-width:680px;margin-bottom:34px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.pillars{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:64px}
+.pillar{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);border-radius:14px;padding:18px}
+.pillar b{display:block;font-family:"Space Grotesk";font-size:1.02rem;margin-bottom:4px}
+.pillar span{font-size:.86rem;color:#9fb0c8}
+@media(max-width:820px){.pillars{grid-template-columns:1fr 1fr}}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:-46px;position:relative;z-index:2;background:#fff;box-shadow:var(--sh)}
+.stat{padding:26px 22px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:"Space Grotesk";font-size:2.1rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{font-size:.9rem;color:var(--ink2)}
+@media(max-width:820px){.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+
+/* about */
+.about{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:start}
+.about p{color:var(--ink2);margin-bottom:16px;font-size:1.03rem}
+.mv{display:grid;gap:14px}
+.mv div{background:var(--bg2);border-radius:14px;padding:22px;border-left:4px solid var(--brand2)}
+.mv h4{font-size:1.05rem;margin-bottom:6px}
+.mv p{margin:0;font-size:.95rem}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+
+/* services */
+.alt{background:var(--bg2)}
+.svc{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.sv{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px;box-shadow:var(--sh)}
+.sv .ic{width:46px;height:46px;border-radius:12px;background:var(--grad);display:grid;place-items:center;color:#fff;margin-bottom:18px}
+.sv .ic svg{width:24px;height:24px}
+.sv h3{font-size:1.3rem;margin-bottom:8px}
+.sv>p{color:var(--ink2);margin-bottom:16px}
+.sv ul{list-style:none;display:grid;gap:8px}
+.sv li{padding-left:24px;position:relative;font-size:.94rem}
+.sv li:before{content:"";position:absolute;left:0;top:8px;width:12px;height:7px;border-left:2px solid var(--brand2);border-bottom:2px solid var(--brand2);transform:rotate(-45deg)}
+@media(max-width:820px){.svc{grid-template-columns:1fr}}
+
+/* flagship */
+.flag{background:var(--navy);color:#fff;border-radius:22px;padding:52px;display:grid;grid-template-columns:1.1fr .9fr;gap:44px;position:relative;overflow:hidden}
+.flag:before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:radial-gradient(rgba(20,184,166,.35),transparent 70%)}
+.flag>*{position:relative}
+.flag .eyebrow{color:#5eead4}
+.flag h3{font-size:clamp(1.7rem,3vw,2.3rem);margin:10px 0 14px}
+.flag p{color:#b9c6da;margin-bottom:18px}
+.flag .steps{display:grid;gap:10px;margin:22px 0 26px}
+.flag .steps div{display:flex;gap:12px;align-items:flex-start;font-size:.95rem;color:#dbe4f0}
+.flag .steps em{flex:none;width:26px;height:26px;border-radius:50%;background:rgba(94,234,212,.15);color:#5eead4;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:.8rem}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.kpi{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:20px}
+.kpi b{display:block;font-family:"Space Grotesk";font-size:1.8rem;color:#5eead4}
+.kpi span{font-size:.85rem;color:#9fb0c8}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:.76rem;font-weight:500;padding:4px 10px;border-radius:999px;background:var(--bg2);color:var(--ink2);border:1px solid var(--line)}
+.flag .tag{background:rgba(255,255,255,.06);color:#cbd5e1;border-color:rgba(255,255,255,.14)}
+@media(max-width:860px){.flag{grid-template-columns:1fr;padding:32px}}
+
+/* portfolio */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.filters button{font:inherit;font-size:.88rem;font-weight:500;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink2);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pc{text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;cursor:pointer;transition:.2s}
+.pc:hover{transform:translateY(-3px);box-shadow:var(--sh);border-color:#c9d6e6}
+.pc .k{display:flex;justify-content:space-between;gap:8px;font-size:.74rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand)}
+.pc .k em{font-style:normal;color:var(--ink2);font-weight:500;text-transform:none;letter-spacing:0}
+.pc h3{font-size:1.12rem}
+.pc p{font-size:.9rem;color:var(--ink2);flex:1}
+.pc .m{display:flex;align-items:baseline;gap:10px;padding:10px 12px;border-radius:10px;background:var(--bg2)}
+.pc .m b{font-family:"Space Grotesk";font-size:1.25rem;color:var(--brand)}
+.pc .m span{font-size:.8rem;color:var(--ink2);line-height:1.35}
+.pc .more{font-size:.85rem;font-weight:600;color:var(--brand)}
+@media(max-width:980px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){.grid{grid-template-columns:1fr}}
+
+dialog{border:0;border-radius:18px;max-width:760px;width:calc(100% - 32px);padding:0;box-shadow:0 30px 80px rgba(0,0,0,.3);margin:auto}
+dialog::backdrop{background:rgba(7,21,43,.55);backdrop-filter:blur(3px)}
+.md{padding:34px}
+.md-top{display:flex;justify-content:space-between;gap:16px;margin-bottom:12px}
+.md h3{font-size:1.5rem;margin-top:6px}
+.x{border:0;background:var(--bg2);width:36px;height:36px;border-radius:50%;font-size:1.3rem;cursor:pointer;flex:none}
+.md .sum{color:var(--ink2);margin-bottom:20px}
+.md h4{font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin:22px 0 10px}
+.pipe{list-style:none;counter-reset:s;display:grid;gap:10px}
+.pipe li{counter-increment:s;display:grid;grid-template-columns:28px 1fr;gap:12px;font-size:.92rem}
+.pipe li:before{content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--grad);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.8rem}
+.pipe b{display:block}
+.pipe span{color:var(--ink2)}
+.wins{list-style:none;display:grid;gap:6px;font-size:.92rem}
+.wins li:before{content:"✓ ";color:var(--brand2);font-weight:700}
+.md .act{margin-top:24px;display:flex;gap:10px;flex-wrap:wrap}
+
+/* training */
+.tr{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:48px}
+.tc{border:1px solid var(--line);border-radius:16px;padding:24px;background:#fff}
+.tc .lv{font-size:.74rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--brand2)}
+.tc h3{font-size:1.12rem;margin:6px 0 8px}
+.tc p{font-size:.9rem;color:var(--ink2);margin-bottom:12px}
+@media(max-width:900px){.tr{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.tr{grid-template-columns:1fr}}
+.partners-h{font-size:.82rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);margin-bottom:16px;text-align:center}
+.partners{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.partners span{padding:12px 20px;border-radius:12px;border:1px solid var(--line);background:#fff;font-weight:600;font-size:.92rem;color:var(--ink)}
+.partners span small{display:block;font-weight:400;font-size:.75rem;color:var(--ink2)}
+
+/* process */
+.proc{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:p}
+.ps{counter-increment:p;padding:22px;border-radius:14px;background:#fff;border:1px solid var(--line);position:relative}
+.ps:before{content:"0" counter(p);font-family:"Space Grotesk";font-weight:700;font-size:1.6rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ps h4{margin:8px 0 6px;font-size:1.02rem}
+.ps p{font-size:.86rem;color:var(--ink2)}
+@media(max-width:980px){.proc{grid-template-columns:1fr 1fr}}
+
+/* industries & tech */
+.ind{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.ind div{padding:20px;border-radius:14px;background:var(--bg2)}
+.ind h4{font-size:1rem;margin-bottom:4px}
+.ind p{font-size:.85rem;color:var(--ink2)}
+@media(max-width:860px){.ind{grid-template-columns:1fr 1fr}}
+.stack{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
+.stack div{border:1px solid var(--line);border-radius:14px;padding:20px}
+.stack h4{font-size:.95rem;margin-bottom:10px}
+@media(max-width:860px){.stack{grid-template-columns:1fr}}
+
+/* clients */
+.cl{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cl div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+.cl b{display:block;font-family:"Space Grotesk";font-size:1.02rem}
+.cl small{color:var(--brand2);font-weight:600;font-size:.76rem;letter-spacing:.06em;text-transform:uppercase}
+.cl p{font-size:.86rem;color:var(--ink2);margin-top:6px}
+@media(max-width:860px){.cl{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.cl,.ind{grid-template-columns:1fr}}
+
+/* founder */
+.fd{display:grid;grid-template-columns:300px 1fr;gap:48px;align-items:center}
+.fd img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:18px;box-shadow:var(--sh)}
+.fd h3{font-size:1.8rem;margin:8px 0 4px}
+.fd .role{color:var(--brand);font-weight:600;margin-bottom:16px}
+.fd p{color:var(--ink2);margin-bottom:14px}
+.fd .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+@media(max-width:760px){.fd{grid-template-columns:1fr}.fd img{max-width:280px}}
+
+/* contact */
+.ct{background:var(--navy);color:#fff;text-align:center}
+.ct h2{font-size:clamp(1.9rem,4vw,2.8rem);margin:12px 0 14px}
+.ct p{color:#b9c6da;max-width:620px;margin:0 auto 30px}
+.ct .eyebrow{color:#5eead4}
+.ct .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.cinfo{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px;text-align:left}
+.cinfo a,.cinfo div{border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.04);border-radius:14px;padding:18px}
+.cinfo small{display:block;color:#9fb0c8;font-size:.78rem;text-transform:uppercase;letter-spacing:.1em;margin-bottom:4px}
+.cinfo b{font-weight:600;word-break:break-word}
+@media(max-width:760px){.cinfo{grid-template-columns:1fr}}
+footer{background:#040d1c;color:#7d8ca3;font-size:.85rem;padding:24px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+.reveal{opacity:0;transform:translateY(16px);transition:.6s ease}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* print = PDF company profile */
+@media print{
+  nav,.filters,.pc .more,.ctas,.print-hide{display:none!important}
+  section{padding:36px 0;break-inside:avoid-page}
+  .hero,.flag,.ct{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .reveal{opacity:1;transform:none}
+  .stats{margin-top:20px}
+  .pc{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#top" class="logo"><i>D</i><span>Diagnify<b>AI</b></span></a>
+    <div class="nl">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#product">Product</a><a href="#portfolio">Portfolio</a><a href="#training">Training</a><a href="#founder">Founder</a>
+    </div>
+    <a href="#contact" class="btn pri nav-cta">Contact us</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="eyebrow">Company Profile · 2026</span>
+    <h1>We build <span>AI that works</span> and train the teams who run it.</h1>
+    <p class="lead">Diagnify AI is an artificial intelligence company delivering AI training, agentic AI solutions, business automation and medical imaging AI for organizations across Egypt, Saudi Arabia, the UAE and Oman.</p>
+    <div class="ctas">
+      <a href="#portfolio" class="btn pri">View our portfolio</a>
+      <a href="#contact" class="btn ghost">Book a consultation</a>
+      <button class="btn ghost print-hide" type="button" onclick="window.print()">Download PDF</button>
+    </div>
+    <div class="pillars">
+      <div class="pillar"><b>AI Training</b><span>Corporate and public programs</span></div>
+      <div class="pillar"><b>Agentic AI</b><span>Agents that reason and act</span></div>
+      <div class="pillar"><b>AI Automation</b><span>n8n, UiPath and integrations</span></div>
+      <div class="pillar"><b>Medical AI</b><span>Virtual contrast brain MRI</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats">
+    <div class="stat"><b id="n-proj">12</b><span>AI solutions delivered</span></div>
+    <div class="stat"><b>8+</b><span>Training partners and institutions</span></div>
+    <div class="stat"><b>4</b><span>Countries served: EG, KSA, UAE, OM</span></div>
+    <div class="stat"><b>150+</b><span>Leads a day processed by one of our automations</span></div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="reveal">
+      <span class="eyebrow">About us</span>
+      <h2 style="font-size:clamp(1.9rem,3.6vw,2.6rem);margin:10px 0 18px">From research to real business results</h2>
+      <p>Diagnify AI started with a hard problem in healthcare: giving radiologists contrast-enhanced brain MRI without injecting patients with gadolinium. That work taught us how to take AI from a research model to a product people can trust.</p>
+      <p>Today we apply the same discipline to business. We design AI agents and automations that plug into the tools companies already use, such as CRMs, WhatsApp, email and documents, and we train teams to build and run these systems themselves.</p>
+      <p>We work Arabic-first. Many of our solutions understand Saudi and Egyptian Arabic, handle Arabic documents and cite their sources, because in sensitive domains an answer you cannot verify is not an answer.</p>
+    </div>
+    <div class="mv reveal">
+      <div><h4>Mission</h4><p>Make practical, trustworthy AI accessible to organizations and the people who work in them.</p></div>
+      <div><h4>Vision</h4><p>To be the leading Arabic-first partner for AI adoption in the Middle East, in both technology and skills.</p></div>
+      <div><h4>Values</h4><p>Measurable outcomes, transparency (cited and explainable answers), hands-on learning, and long-term partnership.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="alt">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <span class="eyebrow">What we do</span>
+      <h2>Four practices, one goal: AI adoption that sticks</h2>
+      <p>We can take you from awareness and training through to a production system, or join at any stage.</p>
+    </div>
+    <div class="svc">
+      <div class="sv reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></div>
+        <h3>AI Training & Upskilling</h3>
+        <p>Practical programs where every participant builds a working AI workflow, not just watches slides.</p>
+        <ul><li>Generative AI and prompt engineering for professionals</li><li>Building AI agents with n8n</li><li>RPA with UiPath plus AI</li><li>RAG and LLM application development</li><li>Executive AI-strategy workshops</li></ul>
+      </div>
+      <div class="sv reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4M9 14h.01M15 14h.01M2 13v3M22 13v3"/></svg></div>
+        <h3>Agentic AI Solutions</h3>
+        <p>AI agents that hold conversations, call tools, research and make decisions within clear rules.</p>
+        <ul><li>Arabic conversational agents for sales and support</li><li>Multi-agent research and analysis platforms</li><li>RAG assistants with cited answers over your documents</li><li>Voice assistants and chatbots</li></ul>
+      </div>
+      <div class="sv reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 6h6a3 3 0 0 1 3 3v6M15 18H9a3 3 0 0 1-3-3V9"/></svg></div>
+        <h3>AI Automation</h3>
+        <p>End-to-end workflows that connect your channels, CRM and data, with AI where judgment is needed.</p>
+        <ul><li>Lead capture, qualification and CRM sync (HubSpot, Sheets)</li><li>WhatsApp, Telegram and email automation</li><li>Email marketing engines with tracking</li><li>Document processing and RPA (UiPath)</li></ul>
+      </div>
+      <div class="sv reveal">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.5 3a3.5 3.5 0 0 0-3.4 4.3A3.5 3.5 0 0 0 5 14a3.5 3.5 0 0 0 4.5 5.5V3ZM14.5 3a3.5 3.5 0 0 1 3.4 4.3A3.5 3.5 0 0 1 19 14a3.5 3.5 0 0 1-4.5 5.5V3Z"/></svg></div>
+        <h3>Medical & Custom AI</h3>
+        <p>Deep-learning products and custom AI systems where accuracy and safety matter.</p>
+        <ul><li>Virtual contrast MRI (our flagship product)</li><li>Brain tumor detection</li><li>DICOM conversion pipelines</li><li>HR AI: resume parsing and candidate matching</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="product">
+  <div class="wrap">
+    <div class="flag reveal">
+      <div>
+        <span class="eyebrow">Flagship product</span>
+        <h3>Virtual Contrast MRI, without the injection</h3>
+        <p>An AI platform that generates contrast-enhanced (T1c) brain MRI from standard non-contrast scans. No gadolinium, which makes it safer for patients with kidney disease, pregnancy or allergies, and for anyone who needs repeated scans.</p>
+        <div class="steps">
+          <div><em>1</em>Standard non-contrast MRI scan (T1, T2, FLAIR)</div>
+          <div><em>2</em>Deep-learning synthesis (CycleGAN, FADM, DD-Res U-Net)</div>
+          <div><em>3</em>Virtual contrast-enhanced T1c image, plus tumor detection</div>
+        </div>
+        <div class="tags" style="margin-bottom:24px"><span class="tag">Deep Learning</span><span class="tag">GANs</span><span class="tag">Diffusion</span><span class="tag">Medical Imaging</span><span class="tag">DICOM</span><span class="tag">BraTS</span></div>
+        <a href="https://www.diagnify-ai.com/" target="_blank" rel="noopener" class="btn pri">Visit diagnify-ai.com ↗</a>
+      </div>
+      <div class="kpis">
+        <div class="kpi"><b>0.96</b><span>SSIM structural similarity</span></div>
+        <div class="kpi"><b>38+ dB</b><span>Image quality (PSNR)</span></div>
+        <div class="kpi"><b>&lt;5 sec</b><span>Processing time per scan</span></div>
+        <div class="kpi"><b>0</b><span>Gadolinium injections needed</span></div>
+        <div class="kpi"><b>~40%</b><span>Estimated cost reduction per scan</span></div>
+        <div class="kpi"><b>DICOM</b><span>Converter to BraTS modalities</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="alt">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <span class="eyebrow">Portfolio</span>
+      <h2>Selected work</h2>
+      <p>Real systems built for clients and partners in Saudi Arabia, Oman, Egypt and the UAE. Concept demos are marked as such. Click a project to see how it works.</p>
+    </div>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<dialog id="pm"><div class="md" id="pm-body"></div></dialog>
+
+<section id="training">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <span class="eyebrow">Training</span>
+      <h2>Training programs</h2>
+      <p>Delivered in Arabic or English, on-site or online, for companies, universities and national programs. Every course is project-based: learners leave with a working build.</p>
+    </div>
+    <div class="tr">
+      <div class="tc reveal"><span class="lv">Beginner · 2 to 4 weeks</span><h3>Generative AI for Professionals</h3><p>Prompt engineering, AI tools for daily work, and responsible use of AI.</p><div class="tags"><span class="tag">ChatGPT</span><span class="tag">Gemini</span><span class="tag">Prompting</span></div></div>
+      <div class="tc reveal"><span class="lv">Intermediate · 4 to 6 weeks</span><h3>AI Agents & Automation with n8n</h3><p>Build agents with memory and tools, connected to WhatsApp, CRM, email and Sheets.</p><div class="tags"><span class="tag">n8n</span><span class="tag">AI Agents</span><span class="tag">APIs</span></div></div>
+      <div class="tc reveal"><span class="lv">Intermediate · 4 weeks</span><h3>Intelligent RPA with UiPath</h3><p>RE Framework automations enhanced with AI for email triage and documents.</p><div class="tags"><span class="tag">UiPath</span><span class="tag">RE Framework</span><span class="tag">AI</span></div></div>
+      <div class="tc reveal"><span class="lv">Advanced · 6 weeks</span><h3>RAG & LLM Application Development</h3><p>Retrieval, embeddings, evaluation and deployment with Python and FastAPI.</p><div class="tags"><span class="tag">Python</span><span class="tag">LangChain</span><span class="tag">FastAPI</span></div></div>
+      <div class="tc reveal"><span class="lv">Business · 1 to 2 days</span><h3>AI Marketing & Sales Automation</h3><p>Lead capture, AI qualification, CRM, follow-up and booking workflows.</p><div class="tags"><span class="tag">HubSpot</span><span class="tag">WhatsApp</span><span class="tag">n8n</span></div></div>
+      <div class="tc reveal"><span class="lv">Leadership · 1 day</span><h3>AI Strategy for Executives</h3><p>Where AI creates value, how to pick use cases, and how to roll out safely.</p><div class="tags"><span class="tag">Strategy</span><span class="tag">ROI</span><span class="tag">Governance</span></div></div>
+    </div>
+    <p class="partners-h">Our team has delivered training with</p>
+    <div class="partners reveal">
+      <span>Samsung Innovation Campus</span>
+      <span>Digital Egypt Pioneers <small>DEPI</small></span>
+      <span>National Telecommunication Institute <small>NTI</small></span>
+      <span>Orange Digital Center</span>
+      <span>AMIT Learning</span>
+      <span>Learn It <small>KSA & UAE</small></span>
+      <span>Data Pill</span>
+      <span>Technology One <small>UAE</small></span>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <span class="eyebrow">Clients & engagements</span>
+      <h2>Trusted across the region</h2>
+    </div>
+    <div class="cl">
+      <div class="reveal"><small>Saudi Arabia</small><b>Fana LTD</b><p>Arabic AI lead-qualification agent with HubSpot sync and WhatsApp follow-up.</p></div>
+      <div class="reveal"><small>Saudi Arabia</small><b>UniStep</b><p>Lead intelligence, email marketing engine and a multi-agent strategy platform.</p></div>
+      <div class="reveal"><small>Oman</small><b>Success Technology</b><p>GenAI for a national applicant tracking system for the Ministry of Labor, with a 40% efficiency gain.</p></div>
+      <div class="reveal"><small>Egypt</small><b>Andalusia Group</b><p>Company-wide ATS with ML matching that cut time-to-hire by 25%.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-h reveal">
+      <span class="eyebrow">How we work</span>
+      <h2>A clear path from idea to impact</h2>
+    </div>
+    <div class="proc">
+      <div class="ps reveal"><h4>Discover</h4><p>Understand the process, data and the metric that matters.</p></div>
+      <div class="ps reveal"><h4>Design</h4><p>Architecture, tools and guardrails, agreed up front.</p></div>
+      <div class="ps reveal"><h4>Build</h4><p>Fast iterations with working demos every week.</p></div>
+      <div class="ps reveal"><h4>Deploy</h4><p>Integrate with your systems, test and go live.</p></div>
+      <div class="ps reveal"><h4>Train & support</h4><p>Hand over, train your team and keep improving.</p></div>
+    </div>
+
+    <div class="sec-h reveal" style="margin-top:80px">
+      <span class="eyebrow">Industries</span>
+      <h2>Where we deliver</h2>
+    </div>
+    <div class="ind">
+      <div class="reveal"><h4>Healthcare</h4><p>Medical imaging AI and diagnostics.</p></div>
+      <div class="reveal"><h4>Real estate & sales</h4><p>Lead qualification and CRM automation.</p></div>
+      <div class="reveal"><h4>Government & HR</h4><p>Recruitment AI and tender analysis.</p></div>
+      <div class="reveal"><h4>Education</h4><p>AI training and learning programs.</p></div>
+      <div class="reveal"><h4>Legal</h4><p>Cited legal assistants for labor law.</p></div>
+      <div class="reveal"><h4>Non-profit</h4><p>Strategy analysis and donor outreach.</p></div>
+      <div class="reveal"><h4>Marketing</h4><p>Campaign engines and personalization.</p></div>
+      <div class="reveal"><h4>Agriculture & IoT</h4><p>Sensor-driven AI agents and alerts.</p></div>
+    </div>
+
+    <div class="stack">
+      <div class="reveal"><h4>AI & LLMs</h4><div class="tags"><span class="tag">OpenAI</span><span class="tag">Gemini</span><span class="tag">LangChain</span><span class="tag">AI Agents</span><span class="tag">Multi-agent</span><span class="tag">RAG</span><span class="tag">PyTorch</span><span class="tag">TensorFlow</span></div></div>
+      <div class="reveal"><h4>Automation</h4><div class="tags"><span class="tag">n8n</span><span class="tag">UiPath</span><span class="tag">Make</span><span class="tag">Zapier</span><span class="tag">Webhooks</span><span class="tag">HubSpot</span><span class="tag">Brevo</span><span class="tag">WhatsApp</span></div></div>
+      <div class="reveal"><h4>Engineering</h4><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Streamlit</span><span class="tag">React</span><span class="tag">Docker</span><span class="tag">Pinecone</span><span class="tag">FAISS</span><span class="tag">SQL</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="founder" class="alt">
+  <div class="wrap fd">
+    <img src="founder.jpg" alt="Mahmoud El Nahal, founder of Diagnify AI" loading="lazy">
+    <div class="reveal">
+      <span class="eyebrow">Founder</span>
+      <h3>Mahmoud El Nahal</h3>
+      <div class="role">Founder · AI & Automation Engineer · AI Instructor</div>
+      <p>Mahmoud builds agentic AI and automation systems for companies in Saudi Arabia, Oman, Egypt and the UAE, and has trained professionals and students with Samsung Innovation Campus, DEPI, NTI, Orange Digital Center and Learn It.</p>
+      <p>His work spans Arabic AI agents for sales, national-scale recruitment AI, cited legal assistants and medical imaging AI.</p>
+      <div class="links">
+        <a class="btn" href="https://mahmoudelnahal.github.io/tech/" target="_blank" rel="noopener">Technical portfolio ↗</a>
+        <a class="btn" href="https://github.com/MahmoudElnahal" target="_blank" rel="noopener">GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="ct">
+  <div class="wrap">
+    <span class="eyebrow">Contact</span>
+    <h2>Let's build your next AI system</h2>
+    <p>Tell us about your process, your team or your training needs. We'll come back with a clear proposal.</p>
+    <div class="ctas">
+      <a class="btn pri" href="https://wa.me/971505060093" target="_blank" rel="noopener">WhatsApp us</a>
+      <a class="btn ghost" href="https://www.diagnify-ai.com/pages/contact.html" target="_blank" rel="noopener">Contact form ↗</a>
+    </div>
+    <div class="cinfo">
+      <a href="tel:+971505060093"><small>Phone & WhatsApp</small><b>+971 50 506 0093</b></a>
+      <a href="https://www.diagnify-ai.com/" target="_blank" rel="noopener"><small>Website</small><b>www.diagnify-ai.com</b></a>
+      <a href="https://www.linkedin.com/company/dignify-ai" target="_blank" rel="noopener"><small>LinkedIn</small><b>Diagnify AI</b></a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© <span id="yr">2026</span> Diagnify AI. All rights reserved.</span><span>AI Training · Agentic AI · AI Automation · Medical AI</span></div></footer>
+
+<script>
+const CATS=[{id:'all',label:'All'},{id:'agents',label:'Agentic AI'},{id:'auto',label:'Automation'},{id:'rag',label:'RAG & Knowledge'},{id:'med',label:'Medical AI'},{id:'hr',label:'HR AI'}];
+const PROJECTS=[
+ {id:'mri',cats:['med'],kick:'Medical AI',tag:'Product',title:'Diagnify: Virtual Contrast MRI',
+  sum:'Generates contrast-enhanced T1c brain MRI from non-contrast T1, T2 and FLAIR scans, with brain tumor detection and a DICOM-to-BraTS converter.',
+  met:['0.96','SSIM, with under 5 seconds of processing per scan'],
+  steps:[['DICOM conversion','A DICOM ZIP is converted, and T1, T2 and FLAIR modalities are extracted automatically.'],['Tumor detection','The scan is checked for abnormal tissue patterns.'],['Synthesis','Deep-learning models (CycleGAN, FADM, DD-Res U-Net) synthesize the contrast-enhanced image.'],['Result','A T1c image is produced in under 5 seconds and can be downloaded.']],
+  wins:['No gadolinium injection','SSIM 0.96 and PSNR 38+ dB','DICOM-compatible'],
+  stack:['PyTorch','GANs','Diffusion','U-Net','DICOM','NIfTI'],link:'https://www.diagnify-ai.com/'},
+ {id:'fana',cats:['agents','auto'],kick:'Agentic AI · CRM',tag:'Client · KSA',title:'Fana: Arabic AI lead qualification',
+  sum:'Captures real-estate leads from Telegram, WhatsApp, the website and Meta/Google forms. An AI agent qualifies them in Saudi Arabic and scores them P1/P2/P3 with transparent rules.',
+  met:['0','duplicate contacts or deals in HubSpot; queue re-ranked every 15 min'],
+  steps:[['Omnichannel intake','Telegram, WhatsApp, web and lead forms are normalized into one lead schema.'],['Conversational qualification','An AI agent with memory chats in Saudi Arabic and collects budget, property fit, financing readiness, timeline and intent.'],['Transparent scoring','Deterministic rules give P1/P2/P3 priority, so sales can see why.'],['Two-way CRM sync','Contacts and deals sync with HubSpot, and phone-based matching merges duplicates.'],['Sales activation','Queues are re-ranked every 15 minutes, with hot-lead alerts and a daily digest.']],
+  wins:['Zero duplicate contacts and deals','Explainable lead priority','Works across 4+ inbound channels'],
+  stack:['n8n','AI Agents','HubSpot','WhatsApp','Telegram','Google Sheets'],link:'https://github.com/MahmoudElnahal/fana-ai-lead-qualification'},
+ {id:'stamp',cats:['agents','auto'],kick:'Agentic AI · Retail',tag:'Concept demo',
+  title:'STAMP: trilingual AI concierge',
+  sum:'A concept demo for a pre-owned luxury boutique. An AI concierge answers in English, French and Arabic from a product sheet, and turns interest into a confirmed request by chat or form. Independent work, not an official STAMP service.',
+  met:['3','languages, with every price in a reply checked by code against the sheet'],
+  steps:[['Understanding','The model turns each message into strict JSON: piece, size, colour, budget and intent.'],['Search in code','Plain code matches colour names, sizes and sold pieces against the product sheet.'],['Grounded reply','The model writes the answer only from the rows that were found.'],['Guardrails','Code removes any price that is not in the sheet, and blocks a false "you are registered".'],['Confirmed request','The client checks a summary and confirms. The team gets an email and a row in a sheet.']],
+  wins:['No invented prices and no false bookings, covered by 11 tests','A sold piece becomes a sourcing request instead of a lost client','One flow across chat and form'],
+  stack:['n8n','AI Agents','OpenAI','Structured Outputs','Guardrails','Multilingual Chat','Google Sheets','Brevo','Gmail','Webhooks','JavaScript','Prompt Engineering'],
+  link:'https://github.com/MahmoudElnahal/stamp-concierge-demo'},
+ {id:'skylife',cats:['agents','auto'],kick:'Agentic AI · Travel',tag:'Concept demo',
+  title:'Saeed: AI travel assistant for Sky Life',
+  sum:'A concept demo for a travel agency. Saeed chats in Emirati Arabic or English on the web and on Telegram, voice notes included, registers trip requests and alerts the sales team. Independent work, not an official company service.',
+  met:['3','ways in (web chat, Telegram, form) that share one lead sheet and CRM'],
+  steps:[['Three channels','Web chat, a Telegram bot with voice notes, and a trip request form.'],['Natural collection','The assistant suggests packages and collects destination, date, travellers and contact one question at a time.'],['Rules in code','Code decides when a request is complete, gives it a reference and handles changes and cancellations.'],['CRM sync','Contacts and deals go to HubSpot, and every message is logged in Google Sheets.'],['Smart alerts','The manager gets an email when a client is upset, asks for a person or makes a large booking.']],
+  wins:['Voice notes answered like text','Changes stay on the same request, covered by 9 tests','Upset clients reach a person'],
+  stack:['n8n','AI Agents','OpenAI','Structured Outputs','Guardrails','Multilingual Chat','Speech to Text','Telegram','HubSpot','Google Sheets','Gmail','Webhooks','JavaScript'],
+  link:'https://github.com/MahmoudElnahal/skylife-travel-assistant-demo'},
+ {id:'unistep-leads',cats:['auto','agents'],kick:'AI Automation',tag:'Client · KSA',title:'UniStep: lead intelligence & email engine',
+  sum:'Scrapes decision-maker data from charity websites, classifies leads with AI and runs tracked email sequences across 16 templates.',
+  met:['150+','leads processed per day with zero manual work'],
+  steps:[['Web extraction','Firecrawl and Jina AI Reader turn websites into structured contact data.'],['AI classification','An LLM classifies each organization to choose the right campaign track.'],['CRM of record','Google Sheets acts as a synchronized CRM with batching.'],['Dynamic campaigns','16 dynamic HTML templates are sent through Brevo.'],['Event-driven funnel','Tracking webhooks advance leads on open or click and stop on bounce or spam.']],
+  wins:['150+ leads/day, fully automated','Deliverability protected by stop rules','CRM always in sync'],
+  stack:['n8n','Brevo','Firecrawl','Jina AI','OpenAI','Webhooks'],link:null},
+ {id:'strategy',cats:['agents','rag'],kick:'Multi-agent AI',tag:'Client · KSA',title:'UniStep Strategy Platform',
+  sum:'A multi-agent platform that diagnoses a non-profit\'s strategic position. PESTLE, Porter\'s Five Forces and benchmarking agents run in waves and export Word and Excel reports.',
+  met:['3','specialist agents; every fact has a source URL and quote'],
+  steps:[['Ingestion','Documents are read, including scanned Arabic via OCR.'],['Research','Agents gather evidence from the web.'],['Specialist agents','PESTLE, Porter and benchmarking agents run in coordinated waves.'],['Evidence discipline','Every claim carries confidence, source URL and quote.'],['Delivery','Live progress over SSE, exported to Word and Excel.']],
+  wins:['Weeks of desk research turned into a guided run','Every fact is auditable','Arabic-first'],
+  stack:['Multi-agent','OpenAI','FastAPI','Selenium','Arabic OCR'],link:'https://github.com/MahmoudElnahal/unistep-strategy-platform'},
+ {id:'ats',cats:['hr','agents'],kick:'HR AI',tag:'Client · Oman',title:'ATS: LLM resume parser & job matcher',
+  sum:'Prototype of the applicant tracking system for the Ministry of Labor of Oman. Parses resumes, scores candidates against a job description and returns a ranked shortlist with written verdicts.',
+  met:['40%','recruitment efficiency gain in the national ATS'],
+  steps:[['Parsing','PDF resumes are structured by an LLM into a typed schema.'],['Summarization','Each candidate gets a concise summary.'],['Semantic matching','Candidates are scored against the job description.'],['Explainable ranking','A ranked shortlist with a written verdict per candidate.'],['Two interfaces','Streamlit for recruiters and FastAPI for integration.']],
+  wins:['Basis of a national-scale ATS','Written verdicts, not just numbers'],
+  stack:['Python','OpenAI','FastAPI','Streamlit','Pydantic','Embeddings'],link:'https://github.com/MahmoudElnahal/ats-resume-matcher'},
+ {id:'labor-rag',cats:['rag'],kick:'RAG · Legal',tag:'Open source',title:'Egyptian Labor Law chatbot',
+  sum:'A RAG assistant for Labor Law 14/2025 that answers with the article number and page, using hybrid Arabic retrieval.',
+  met:['94%','Recall@8 on an evaluation set'],
+  steps:[['Arabic normalization','Questions and law text are normalized for robust matching.'],['Exact article lookup','"Article 54" style questions go straight to the article.'],['Hybrid retrieval','BM25 with a legal-synonym layer plus embeddings, fused with RRF.'],['Grounded answer','The LLM answers only from retrieved text and cites article and page.']],
+  wins:['Measured 94% Recall@8','Every answer is cited','FastAPI service'],
+  stack:['RAG','BM25','Embeddings','OpenAI','FastAPI','Arabic NLP'],link:'https://github.com/MahmoudElnahal/egyptian-labor-law-chatbot'},
+ {id:'advisor',cats:['rag','agents'],kick:'Voice AI · RAG',tag:'Open source',title:'Smart Legal Advisor (voice + chat)',
+  sum:'An Arabic chat and live voice-call assistant for labor law, with hybrid retrieval running entirely in the browser.',
+  met:['4','retrieval signals fused in the browser'],
+  steps:[['Voice in','Web Speech API captures Arabic speech.'],['In-browser retrieval','BM25, embeddings, metadata boosting and reranking.'],['Inspector','See and tune exactly which passages were used.'],['Voice out','Gemini answers and the reply is spoken back.']],
+  wins:['No backend needed for retrieval','Natural Arabic voice experience'],
+  stack:['React','TypeScript','Gemini','RAG','Web Speech API'],link:'https://github.com/MahmoudElnahal/smart-legal-advisor'},
+ {id:'tashih',cats:['rag'],kick:'Trustworthy AI',tag:'Open source',title:'Tashih AI: hadith verification',
+  sum:'Type a hadith and get its grading, grader and source. The verdict comes from sources through fixed code, never from the LLM.',
+  met:['0','LLM-generated verdicts'],
+  steps:[['Normalization','Typo-tolerant Arabic normalization and fuzzy matching.'],['Source lookup','Text is matched against hadith sources.'],['Deterministic verdict','Grading is extracted by code; the LLM never decides.'],['Honest failure','If not found, it says so instead of guessing.']],
+  wins:['Hallucination-proof design','Tested and Dockerized'],
+  stack:['FastAPI','Streamlit','Docker','pytest','Arabic NLP'],link:'https://github.com/MahmoudElnahal/tashih-ai'},
+ {id:'rashad',cats:['rag'],kick:'Document AI',tag:'Open source',title:'Rashad Engine: tenders & RFPs',
+  sum:'Upload Arabic government tenders and RFPs, ask questions across all of them and get answers cited by file and page.',
+  met:['File+page','citation on every answer'],
+  steps:[['Extraction','PyMuPDF extracts Arabic text with page metadata.'],['Indexing','Page-aware chunks embedded into FAISS.'],['Cross-document QA','Retrieval across all uploaded files at once.'],['Cited answers','Each answer points to the file and page.']],
+  wins:['Built for proposal teams','Multi-file citations'],
+  stack:['LangChain','FAISS','OpenAI','Streamlit','RAG'],link:'https://github.com/MahmoudElnahal/rashad-engine'},
+ {id:'agents',cats:['agents','auto'],kick:'Agents + RPA',tag:'Open source',title:'AI Agents & Intelligent Automation',
+  sum:'Two agents on two platforms chained end to end: an n8n agent turns farm sensor data into alerts; a UiPath agent triages the inbox and files reports to Drive.',
+  met:['2','platforms chained, fully unattended'],
+  steps:[['Sensor reasoning','n8n agent decides between an alert and a routine report.'],['Handoff','The decision is sent as a structured email.'],['RPA triage','UiPath RE Framework agent classifies each email.'],['Filing','Reports are summarized and uploaded to Google Drive.']],
+  wins:['Cross-platform agent chaining','Fully unattended'],
+  stack:['UiPath','n8n','LangChain','Gmail','Google Drive'],link:'https://github.com/MahmoudElnahal/ai-agents-automation'},
+ {id:'kb',cats:['rag','auto'],kick:'RAG · n8n',tag:'Workflow',title:'Live knowledge assistant on Google Drive',
+  sum:'An n8n RAG pipeline that indexes a live Google Drive folder in Pinecone and answers questions, refreshing every hour.',
+  met:['1h','refresh cycle keeps answers current'],
+  steps:[['Watch','n8n reads a live Drive folder.'],['Embed & index','Documents are chunked, embedded and stored in Pinecone.'],['Answer','An agent retrieves and answers.'],['Stay fresh','Hourly re-sync of changed documents.']],
+  wins:['Maintainable by non-developers','Always up to date'],
+  stack:['n8n','Pinecone','RAG','Google Drive','OpenAI'],link:null},
+ {id:'cv',cats:['hr'],kick:'GenAI product',tag:'Open source',title:'CV-AI Builder',
+  sum:'Score a CV against a job description, rewrite it with AI, build a new one from templates, and export to PDF or DOCX.',
+  met:['6','tools in one app'],
+  steps:[['Analyze','Parse CV and job description.'],['Score','ATS-style match score with gaps.'],['Rewrite','LLM rewrites for the target role.'],['Export','PDF or DOCX, with a reports dashboard.']],
+  wins:['End-to-end job-seeker toolkit'],
+  stack:['Streamlit','OpenAI','FastAPI','Pydantic'],link:'https://github.com/MahmoudElnahal/cv-ai-builder'}
+];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let cur='all';
+function renderFilters(){
+  $('#filters').innerHTML=CATS.map(c=>`<button type="button" data-cat="${c.id}" aria-pressed="${c.id===cur}">${c.label}</button>`).join('');
+}
+function renderGrid(){
+  const list=PROJECTS.filter(p=>cur==='all'||p.cats.includes(cur));
+  $('#grid').innerHTML=list.map(p=>`<button type="button" class="pc" data-p="${p.id}">
+    <div class="k"><span>${esc(p.kick)}</span><em>${esc(p.tag)}</em></div>
+    <h3>${esc(p.title)}</h3><p>${esc(p.sum)}</p>
+    <div class="m"><b>${esc(p.met[0])}</b><span>${esc(p.met[1])}</span></div>
+    <div class="tags">${p.stack.slice(0,5).map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div>
+    <span class="more">See how it works →</span></button>`).join('');
+}
+$('#filters').addEventListener('click',e=>{const b=e.target.closest('[data-cat]');if(!b)return;cur=b.dataset.cat;renderFilters();renderGrid();});
+$('#grid').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(b)openP(b.dataset.p);});
+function openP(id){
+  const p=PROJECTS.find(x=>x.id===id);if(!p)return;
+  $('#pm-body').innerHTML=`<div class="md-top"><div><span class="eyebrow">${esc(p.kick)} · ${esc(p.tag)}</span><h3>${esc(p.title)}</h3></div><button class="x" type="button" data-close aria-label="Close">×</button></div>
+    <p class="sum">${esc(p.sum)}</p>
+    <h4>How it works</h4><ol class="pipe">${p.steps.map(s=>`<li><div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div></li>`).join('')}</ol>
+    <h4>Outcomes</h4><ul class="wins">${p.wins.map(w=>`<li>${esc(w)}</li>`).join('')}</ul>
+    <h4>Technology</h4><div class="tags">${p.stack.map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div>
+    <div class="act">${p.link?`<a class="btn pri" href="${p.link}" target="_blank" rel="noopener">${p.link.includes('github')?'View code on GitHub':'Visit website'} ↗</a>`:`<span class="tag">Private client work: details on request</span>`}<a class="btn" href="#contact" data-close>Discuss a similar project</a></div>`;
+  $('#pm').showModal();
+}
+$('#pm').addEventListener('click',e=>{if(e.target.closest('[data-close]')||e.target===$('#pm'))$('#pm').close();});
+renderFilters();renderGrid();
+$('#n-proj').textContent=PROJECTS.filter(p=>p.tag!=='Concept demo').length;
+$('#yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+window.addEventListener('beforeprint',()=>document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in')));
+</script>
+</body>
+</html>
