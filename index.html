@@ -348,7 +348,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
     <div class="sec-h reveal">
       <span class="eyebrow">Portfolio</span>
       <h2>Selected work</h2>
-      <p>Real systems built for clients and partners in Saudi Arabia, Oman, Egypt and the UAE. Click a project to see how it works.</p>
+      <p>Real systems built for clients and partners in Saudi Arabia, Oman, Egypt and the UAE. Concept demos are marked as such. Click a project to see how it works.</p>
     </div>
     <div class="filters" id="filters"></div>
     <div class="grid" id="grid"></div>
@@ -489,6 +489,22 @@ const PROJECTS=[
   steps:[['Omnichannel intake','Telegram, WhatsApp, web and lead forms are normalized into one lead schema.'],['Conversational qualification','An AI agent with memory chats in Saudi Arabic and collects budget, property fit, financing readiness, timeline and intent.'],['Transparent scoring','Deterministic rules give P1/P2/P3 priority, so sales can see why.'],['Two-way CRM sync','Contacts and deals sync with HubSpot, and phone-based matching merges duplicates.'],['Sales activation','Queues are re-ranked every 15 minutes, with hot-lead alerts and a daily digest.']],
   wins:['Zero duplicate contacts and deals','Explainable lead priority','Works across 4+ inbound channels'],
   stack:['n8n','AI Agents','HubSpot','WhatsApp','Telegram','Google Sheets'],link:'https://github.com/MahmoudElnahal/fana-ai-lead-qualification'},
+ {id:'stamp',cats:['agents','auto'],kick:'Agentic AI · Retail',tag:'Concept demo',
+  title:'STAMP: trilingual AI concierge',
+  sum:'A concept demo for a pre-owned luxury boutique. An AI concierge answers in English, French and Arabic from a product sheet, and turns interest into a confirmed request by chat or form. Independent work, not an official STAMP service.',
+  met:['3','languages, with every price in a reply checked by code against the sheet'],
+  steps:[['Understanding','The model turns each message into strict JSON: piece, size, colour, budget and intent.'],['Search in code','Plain code matches colour names, sizes and sold pieces against the product sheet.'],['Grounded reply','The model writes the answer only from the rows that were found.'],['Guardrails','Code removes any price that is not in the sheet, and blocks a false "you are registered".'],['Confirmed request','The client checks a summary and confirms. The team gets an email and a row in a sheet.']],
+  wins:['No invented prices and no false bookings, covered by 11 tests','A sold piece becomes a sourcing request instead of a lost client','One flow across chat and form'],
+  stack:['n8n','AI Agents','OpenAI','Structured Outputs','Guardrails','Multilingual Chat','Google Sheets','Brevo','Gmail','Webhooks','JavaScript','Prompt Engineering'],
+  link:'https://github.com/MahmoudElnahal/stamp-concierge-demo'},
+ {id:'skylife',cats:['agents','auto'],kick:'Agentic AI · Travel',tag:'Concept demo',
+  title:'Saeed: AI travel assistant for Sky Life',
+  sum:'A concept demo for a travel agency. Saeed chats in Emirati Arabic or English on the web and on Telegram, voice notes included, registers trip requests and alerts the sales team. Independent work, not an official company service.',
+  met:['3','ways in (web chat, Telegram, form) that share one lead sheet and CRM'],
+  steps:[['Three channels','Web chat, a Telegram bot with voice notes, and a trip request form.'],['Natural collection','The assistant suggests packages and collects destination, date, travellers and contact one question at a time.'],['Rules in code','Code decides when a request is complete, gives it a reference and handles changes and cancellations.'],['CRM sync','Contacts and deals go to HubSpot, and every message is logged in Google Sheets.'],['Smart alerts','The manager gets an email when a client is upset, asks for a person or makes a large booking.']],
+  wins:['Voice notes answered like text','Changes stay on the same request, covered by 9 tests','Upset clients reach a person'],
+  stack:['n8n','AI Agents','OpenAI','Structured Outputs','Guardrails','Multilingual Chat','Speech to Text','Telegram','HubSpot','Google Sheets','Gmail','Webhooks','JavaScript'],
+  link:'https://github.com/MahmoudElnahal/skylife-travel-assistant-demo'},
  {id:'unistep-leads',cats:['auto','agents'],kick:'AI Automation',tag:'Client · KSA',title:'UniStep: lead intelligence & email engine',
   sum:'Scrapes decision-maker data from charity websites, classifies leads with AI and runs tracked email sequences across 16 templates.',
   met:['150+','leads processed per day with zero manual work'],
@@ -579,7 +595,7 @@ function openP(id){
 }
 $('#pm').addEventListener('click',e=>{if(e.target.closest('[data-close]')||e.target===$('#pm'))$('#pm').close();});
 renderFilters();renderGrid();
-$('#n-proj').textContent=PROJECTS.length;
+$('#n-proj').textContent=PROJECTS.filter(p=>p.tag!=='Concept demo').length;
 $('#yr').textContent=new Date().getFullYear();
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
